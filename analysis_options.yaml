@@ -1,0 +1,24 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
+    - prefer_final_fields
+    - prefer_single_quotes
+    - always_declare_return_types
+    - prefer_typing_uninitialized_variables
+    - avoid_unnecessary_containers
+    - use_key_in_widget_constructors
+    - sort_pub_dependencies
+    - always_use_package_imports
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.config.dart"
+    - "**/*.mocks.dart"
+  errors:
+    invalid_annotation_target: ignore
